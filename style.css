@@ -1,0 +1,159 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #c7e49f;
+}
+
+/* HEADER */
+header {
+    background: white;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #4a7c2c;
+}
+
+.logo span {
+    color: #ff7f27;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #4a7c2c;
+}
+
+.logout-btn {
+    margin-left: 25px;
+    padding: 8px 20px;
+    background: #ff7f27;
+    color: white !important;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+.user-name {
+    margin-left: 15px;
+    font-size: 18px;
+    color: #2e4d1f;
+}
+
+/* HERO SECTION */
+.hero {
+    width: 90%;
+    background: white;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 20px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.hero-left img {
+    width: 420px;
+}
+
+.hero-right h2 {
+    color: #4a7c2c;
+    font-size: 35px;
+}
+
+.hero-right h1 {
+    font-size: 48px;
+    margin: 10px 0;
+    color: #2e4d1f;
+}
+
+.hero-right p {
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: #ff7f27;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* CONTACT BOX */
+.contact-box {
+    width: 90%;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.contact-box h2 {
+    font-size: 32px;
+    color: #4a7c2c;
+}
+
+.contact-box a {
+    color: #ff7f27;
+    font-weight: 600;
+}
+
+/* LOGIN PAGE */
+.form-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-box {
+    width: 380px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.tabs {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.tab {
+    width: 50%;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    background: #e0f0c0;
+}
+
+.tab.active {
+    background: #4a7c2c;
+    color: white;
+}
+
+.form {
+    display: none;
+}
+
+.form.active {
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
